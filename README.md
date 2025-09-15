@@ -2,16 +2,16 @@
 
 🔗 [Project Demo Video](https://www.youtube.com/watch?v=Yu86FzeQQ90)
 
-This repository documents my software development internship project with **Martinrea International**, where I rebuilt **LiMANS** (License Management System) from the ground up. The project involved migrating the system from a low-code Joget platform to a scalable, custom-built solution with modern technologies.  
+During my software development internship with **Martinrea International**, I independently rebuilt **LiMANS** (License Management System) as a **full-stack application**. This project involved owning the entire migration process—from database design to frontend delivery—without relying on existing frameworks or prebuilt solutions.  
 
 ## Project Highlights
-- **System Migration**: Transitioned LiMANS from Joget to a PostgreSQL-based architecture for scalability and reliability.  
-- **Database Design**: Built and optimized database schemas to support license, customer, and product management workflows.  
-- **Backend Development**: Implemented robust APIs to handle data operations, ensuring seamless integration across services.  
-- **Testing & Validation**: Utilized Postman for API testing and DBeaver for database management and query optimization.  
-- **Frontend Development**: Created a responsive, user-friendly interface with clean API integration for improved usability.  
-- **End-to-End Delivery**: Oversaw the full migration process, ensuring consistency, data integrity, and smooth system adoption.  
+- **Independent System Migration**: Solely transitioned LiMANS from a low-code Joget platform to a fully custom, PostgreSQL-based solution.  
+- **Database Architecture**: Designed and implemented schemas to support licensing, customer, product, and cloud instance management.  
+- **Backend Engineering**: Built and tested APIs from scratch to ensure reliable data operations and seamless integration.  
+- **Validation & Management**: Used Postman to validate API functionality and DBeaver for database management and optimization.  
+- **Frontend Development**: Independently created a responsive, modern UI with clean API integration and strong usability.  
+- **End-to-End Ownership**: Delivered the project as a one-person full-stack developer, maintaining consistency, data integrity, and usability across all phases.  
 
 ---
 
-✅ This project provided hands-on experience in **database design, backend engineering, frontend development, and full-stack integration** within a real-world enterprise environment.  
+✅ This project demonstrates my ability to **independently design, build, and deliver a full-stack enterprise application**, combining database design, backend API development, and frontend implementation into a cohesive system.  
